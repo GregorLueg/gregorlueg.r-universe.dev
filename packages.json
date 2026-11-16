@@ -17,7 +17,7 @@
   {
     "package": "bixverse.gpu",
     "url": "https://github.com/GregorLueg/bixverse.gpu",
-    "branch": "*release"
+    "branch": "main"
   },
   {
     "package": "genewalkR",
