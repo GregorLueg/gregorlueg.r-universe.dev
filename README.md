@@ -23,7 +23,7 @@ install.packages(
 | [bixverse.plots](https://github.com/GregorLueg/bixverse.plots) | Plotting functions for bixverse |
 | [bixverse.gpu](https://github.com/GregorLueg/bixverse.gpu) | GPU methods via cubecl and WGPU: k-means, correlations and single cell acceleration |
 | [manifoldsR](https://github.com/GregorLueg/manifoldsR) | Fast low-dimensional embeddings and clustering via Rust |
-| [annsearchR](https://github.com/GregorLueg/annsearchR) | Fast approximate nearest neighbour search |
+| [annsearchR](https://github.com/bixverse/annsearchR) | Fast approximate nearest neighbour search |
 | [genewalkR](https://github.com/GregorLueg/genewalkR) | Graph algorithms: diffusions and small neural networks like node2vec |
 | [devforge](https://github.com/GregorLueg/devforge) | Development tooling for the bixverse family |
 
