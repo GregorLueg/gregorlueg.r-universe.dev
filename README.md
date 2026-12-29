@@ -25,7 +25,7 @@ install.packages(
 | [manifoldsR](https://github.com/GregorLueg/manifoldsR) | Fast low-dimensional embeddings and clustering via Rust |
 | [annsearchR](https://github.com/bixverse/annsearchR) | Fast approximate nearest neighbour search |
 | [genewalkR](https://github.com/GregorLueg/genewalkR) | Graph algorithms: diffusions and small neural networks like node2vec |
-| [devforge](https://github.com/GregorLueg/devforge) | Development tooling for the bixverse family |
+| [devforge](https://github.com/bixverse/devforge) | Development tooling for the bixverse family |
 
 manifoldsR is a hard Imports: of bixverse and bixverse.gpu, and isn't on CRAN,
 so neither resolves its dependencies without this universe. bixverse.plots and
