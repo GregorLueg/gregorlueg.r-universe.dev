@@ -19,7 +19,7 @@ install.packages(
 
 | Package | What it is |
 |---|---|
-| [bixverse](https://github.com/GregorLueg/bixverse) | Rust-accelerated bioinformatics and computational biology workflows |
+| [bixverse](https://github.com/bixverse/bixverse) | Rust-accelerated bioinformatics and computational biology workflows |
 | [bixverse.plots](https://github.com/GregorLueg/bixverse.plots) | Plotting functions for bixverse |
 | [bixverse.gpu](https://github.com/GregorLueg/bixverse.gpu) | GPU methods via cubecl and WGPU: k-means, correlations and single cell acceleration |
 | [manifoldsR](https://github.com/bixverse/manifoldsR) | Fast low-dimensional embeddings and clustering via Rust |
