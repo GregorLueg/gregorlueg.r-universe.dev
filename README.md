@@ -22,9 +22,9 @@ install.packages(
 | [bixverse](https://github.com/GregorLueg/bixverse) | Rust-accelerated bioinformatics and computational biology workflows |
 | [bixverse.plots](https://github.com/GregorLueg/bixverse.plots) | Plotting functions for bixverse |
 | [bixverse.gpu](https://github.com/GregorLueg/bixverse.gpu) | GPU methods via cubecl and WGPU: k-means, correlations and single cell acceleration |
-| [manifoldsR](https://github.com/GregorLueg/manifoldsR) | Fast low-dimensional embeddings and clustering via Rust |
+| [manifoldsR](https://github.com/bixverse/manifoldsR) | Fast low-dimensional embeddings and clustering via Rust |
 | [annsearchR](https://github.com/bixverse/annsearchR) | Fast approximate nearest neighbour search |
-| [genewalkR](https://github.com/GregorLueg/genewalkR) | Graph algorithms: diffusions and small neural networks like node2vec |
+| [genewalkR](https://github.com/bixverse/genewalkR) | Graph algorithms: diffusions and small neural networks like node2vec |
 | [devforge](https://github.com/bixverse/devforge) | Development tooling for the bixverse family |
 
 manifoldsR is a hard Imports: of bixverse and bixverse.gpu, and isn't on CRAN,
